@@ -5,7 +5,7 @@ A simple, accessible, responsive portfolio built with semantic **HTML**, modern 
 - Semantic HTML structure and landmarks
 - Accessibility features (`alt`, labels, keyboard-friendly controls)
 - Responsive layout via Flexbox/Grid and media queries
-- Interactivity: theme toggle, mobile menu, filters, client-side form validation
+- Interactivity: theme toggle, mobile menu, filters, client-side form validation 
 
 ## Project Structure
 
